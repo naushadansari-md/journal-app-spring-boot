@@ -1,55 +1,49 @@
 # 📓 Journal App - Spring Boot Backend
 
-A backend application built using Java and Spring Boot that allows users to create, manage, and organize personal journal entries securely.
+A backend application built using Java and Spring Boot to manage personal journal entries with REST APIs.
 
 ---
 
 ## 🚀 Features
 
-### 👤 User Management
-- User registration
-- Secure login (can be extended with JWT)
-- User-specific journal entries
-
-### 📝 Journal Module
-- Create journal entry
-- View all entries
-- Update entry
-- Delete entry
-
-### 🔒 Security (Optional/Extendable)
-- Basic authentication / JWT-ready structure
-- User-specific data isolation
-
-### 📄 Additional Features
-- RESTful API design
-- Input validation
-- Exception handling
-- Clean layered architecture
+- Create journal entry  
+- View all journal entries  
+- Get journal by ID  
+- Update journal  
+- Delete journal  
+- REST API architecture  
+- Clean layered structure  
 
 ---
 
 ## 🧱 Tech Stack
 
-- Java 17
-- Spring Boot
-- Spring Web
-- Spring Data JPA
-- MySQL
-- Maven
-- Lombok
+- Java 17  
+- Spring Boot  
+- Spring Web  
+- Spring Data JPA  
+- MySQL / H2  
+- Maven  
+- Lombok  
 
 ---
 
 ## 📡 API Endpoints
 
-### 👤 User
-- `POST /api/users/register`
-- `POST /api/users/login`
+- POST `/api/journals`  
+- GET `/api/journals`  
+- GET `/api/journals/{id}`  
+- PUT `/api/journals/{id}`  
+- DELETE `/api/journals/{id}`  
 
-### 📝 Journal
-- `POST /api/journals`
-- `GET /api/journals`
-- `GET /api/journals/{id}`
-- `PUT /api/journals/{id}`
-- `DELETE /api/journals/{id}`
+---
+
+## 🛠️ Run Locally
+
+1. Clone repo  
+2. Create DB  
+3. Update application.properties  
+4. Run:
+
+```bash
+mvn spring-boot:run
