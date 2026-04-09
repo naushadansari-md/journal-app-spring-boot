@@ -33,6 +33,8 @@ public class AdminController {
             return new ResponseEntity<>("Admin user created successfully", HttpStatus.CREATED);
         } catch (Exception e) {
             return new ResponseEntity<>(HttpStatus.BAD_REQUEST);
+
+            // return new ResponseEnttity<>(HttpStatus.BAD_REQUEST);
         }
     }
 }
